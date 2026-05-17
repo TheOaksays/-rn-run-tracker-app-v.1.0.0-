@@ -1,3 +1,5 @@
+// ไฟล์ที่ใช้ตั้งค่าการเชื่อมต่อไปยัง Supabase ซึ่งต้องใช้ URL และ KEY ของ Supabase
+
 import { createClient } from "@supabase/supabase-js";
 
 const SUPABASE_URL = "https://qqfexkeymnesmtpknych.supabase.co";
